@@ -1,0 +1,11 @@
+{
+    "builds":[{
+        "src":"myapp/wsgi.py",
+        "use":"@vercel/python",
+        "config":{"maxLamdaSize":"15mb","runtime":"python3.12"}
+    }],
+    "routes":[{
+        "src":"myapp/wsgi.py",
+        "use":"@vercel/python"
+    }]
+}
